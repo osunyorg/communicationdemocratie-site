@@ -61,8 +61,8 @@ items:
     descendants_targets: []
     path: "/pages/enjeux/discours-des-ong"
     file: content/fr/pages/enjeux/discours-des-ong/_index.html
-  - title: Communicants responsables
-    slug: communicants-responsables
+  - title: 'Communication responsable '
+    slug: communication-responsable
     target: "/fr/enjeux/formation-communication-responsable/"
     kind: page
     new_tab: false
