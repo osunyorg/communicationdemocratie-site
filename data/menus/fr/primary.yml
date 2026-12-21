@@ -164,6 +164,13 @@ items:
     descendants_targets: []
     path: "/pages/publications/rapports"
     file: content/fr/pages/publications/rapports/_index.html
+  - title: Ressources pédagogiques
+    slug: ressources-pedagogiques
+    target: ''
+    kind: blank
+    new_tab: false
+    children: []
+    descendants_targets: []
   - title: Actualités
     slug: actualites
     target: "/fr/publications/actualites/"
@@ -183,6 +190,7 @@ items:
     path: "/posts_categories/points-de-vue"
     file: content/fr/posts_categories/points-de-vue/_index.html
   descendants_targets:
+  - ''
   - "/fr/publications/actualites/"
   - "/fr/publications/points-de-vue/"
   - "/fr/publications/rapports/"
