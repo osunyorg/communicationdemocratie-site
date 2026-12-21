@@ -63,18 +63,18 @@ items:
     file: content/fr/pages/enjeux/discours-des-ong/_index.html
   - title: Communicants responsables
     slug: communicants-responsables
-    target: "/fr/enjeux/communicants-responsables/"
+    target: "/fr/enjeux/formation-communication-responsable/"
     kind: page
     new_tab: false
     children: []
     descendants_targets: []
-    path: "/pages/enjeux/communicants-responsables"
-    file: content/fr/pages/enjeux/communicants-responsables/_index.html
+    path: "/pages/enjeux/formation-communication-responsable"
+    file: content/fr/pages/enjeux/formation-communication-responsable/_index.html
   descendants_targets:
-  - "/fr/enjeux/communicants-responsables/"
   - "/fr/enjeux/communication-consommation/"
   - "/fr/enjeux/communication-et-rse/"
   - "/fr/enjeux/discours-des-ong/"
+  - "/fr/enjeux/formation-communication-responsable/"
   - "/fr/enjeux/influence/"
   - "/fr/enjeux/mediasannonceurs/"
   - "/fr/enjeux/pubnumerique/"
